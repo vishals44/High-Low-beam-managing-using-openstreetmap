@@ -18,7 +18,7 @@ export default function LoginScreen({ navigation }) {
   const handleLogin = async () => {
     try {
 
-      const response = await fetch("http://YOUR_PC_IP:3000/logs", {
+      const response = await fetch("http://192.168.1.23:3000/logs", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

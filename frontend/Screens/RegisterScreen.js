@@ -19,7 +19,7 @@ export default function RegisterScreen({ navigation }) {
   const handleRegister = async () => {
     try {
 
-      const response = await fetch("http://YOUR_PC_IP:3000/users", {
+      const response = await fetch("http://192.168.1.23:3000/users", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
