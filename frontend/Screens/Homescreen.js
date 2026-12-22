@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, TouchableOpacity } from "react-native";
 import * as Location from "expo-location";
 
 // your computer's IP address, same as in the Login and Register screens
-const API = "http://10.165.8.98:3000";;
+const API = "http://YOUR_PC_IP:3000";;
 
 export default function HomeScreen({ route }) {
   const { user_id } = route.params; // sent by LoginScreen
